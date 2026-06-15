@@ -287,23 +287,7 @@ Em uma versão real, o sistema poderia ser integrado a:
 
 ---
 
-## 12. Roteiro Resumido do Vídeo
-
-O vídeo técnico deve ter até 5 minutos e pode seguir esta estrutura:
-
-1. Apresentação do grupo e do problema;
-2. Explicação da solução CHARGE CORE;
-3. Demonstração do menu no terminal;
-4. Execução da demonstração automática;
-5. Explicação dos dados gerados;
-6. Relação com energia renovável e sustentabilidade;
-7. Conclusão sobre a viabilidade técnica.
-
-Importante: o protagonismo deve ser dos integrantes do grupo, sem narração automatizada por IA.
-
----
-
-## 13. Conclusão
+## 12. Conclusão
 
 O CHARGE CORE comprova, por meio de uma simulação funcional, a viabilidade inicial de uma solução inteligente para gerenciamento de recarga de veículos elétricos.
 
